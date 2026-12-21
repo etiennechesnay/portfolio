@@ -43,6 +43,9 @@ vi.mock("~/assets/portfolio-cards/canalplus_tv.png", () => ({
 vi.mock("~/assets/portfolio-cards/f1memo.png", () => ({
   default: "f1memo.png",
 }));
+vi.mock("~/assets/portfolio-cards/irm.png", () => ({
+  default: "irm.png",
+}));
 vi.mock("~/assets/portfolio-cards/shadow.png", () => ({
   default: "shadow.png",
 }));
@@ -76,11 +79,18 @@ describe("PortfolioSection", () => {
     expect(screen.getByTestId("carousel")).toBeInTheDocument();
   });
 
-  it("should pass 5 projects to carousel", () => {
+  it("should pass 6 projects to carousel", () => {
     render(<PortfolioSection />);
 
     const projectCards = screen.getAllByTestId("project-card");
-    expect(projectCards).toHaveLength(5);
+    expect(projectCards).toHaveLength(6);
+  });
+
+  it("should present International Rugby Manager as the first project", () => {
+    render(<PortfolioSection />);
+
+    const projectCards = screen.getAllByTestId("project-card");
+    expect(projectCards[0]).toHaveTextContent("International Rugby Manager");
   });
 
   it("should have full screen height", () => {

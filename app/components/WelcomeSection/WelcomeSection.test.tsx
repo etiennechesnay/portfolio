@@ -42,7 +42,7 @@ describe("WelcomeSection", () => {
     expect(screen.getByRole("heading", { level: 1 })).toBeInTheDocument();
   });
 
-  it("should render the job title", () => {
+  it("should render the Senior Full Stack Engineer job title", () => {
     const ref = createScrollRef();
 
     render(
@@ -51,9 +51,7 @@ describe("WelcomeSection", () => {
       </div>
     );
 
-    // Job title is translated - look for the paragraph
-    const jobTitle = document.querySelector("p");
-    expect(jobTitle).toBeInTheDocument();
+    expect(screen.getByText("Senior Full Stack Engineer")).toBeInTheDocument();
   });
 
   it("should render the Wave component", () => {

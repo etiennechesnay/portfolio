@@ -54,12 +54,21 @@ describe("SkillsSection", () => {
     expect(skillCards.length).toBeGreaterThan(0);
   });
 
-  it("should render 16 skills", () => {
+  it("should render 20 skills", () => {
     render(<SkillsSection />);
 
     const skillCards = screen.getAllByTestId("skill-card");
-    expect(skillCards).toHaveLength(16);
+    expect(skillCards).toHaveLength(20);
   });
+
+  it.each(["Fastify", "PostgreSQL", "Supabase", "Linux"])(
+    "should render the %s back-end skill used in International Rugby Manager",
+    (skill) => {
+      render(<SkillsSection />);
+
+      expect(screen.getByText(skill)).toBeInTheDocument();
+    }
+  );
 
   it("should render React skill", () => {
     render(<SkillsSection />);
