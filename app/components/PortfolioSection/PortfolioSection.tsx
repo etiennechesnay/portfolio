@@ -8,6 +8,7 @@ import SectionTitle from "../SectionTitle";
 import canalPlusImage from "~/assets/portfolio-cards/canalplus.png";
 import canalPlusTVImage from "~/assets/portfolio-cards/canalplus_tv.png";
 import f1memoImage from "~/assets/portfolio-cards/f1memo.png";
+import irmImage from "~/assets/portfolio-cards/irm.png";
 import shadowImage from "~/assets/portfolio-cards/shadow.png";
 import stonalImage from "~/assets/portfolio-cards/stonal.png";
 
@@ -15,6 +16,20 @@ export default function PortfolioSection() {
   const { t } = useTranslation();
 
   const projectsData = [
+    {
+      title: t("portfolio.irm.title"),
+      description: t("portfolio.irm.description"),
+      technologies: [
+        "React",
+        "Typescript",
+        "Next.Js",
+        "Fastify",
+        "PostgreSQL",
+        "Docker",
+      ],
+      image: irmImage,
+      href: "https://internationalrugbymanager.com",
+    },
     {
       title: t("portfolio.f1memo.title"),
       description: t("portfolio.f1memo.description"),

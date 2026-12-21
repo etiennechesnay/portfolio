@@ -1,17 +1,21 @@
 {
   "firstName": "Etienne",
   "lastName": "Chesnay",
-  "jobTitle": "Ingénieur Front-End Senior",
-  "seoDescription": "Ingénieur Front-End Senior spécialisé en React, TypeScript et technologies web modernes. Portfolio d'Etienne Chesnay.",
+  "jobTitle": "Ingénieur Full Stack Senior",
+  "seoDescription": "Ingénieur Full Stack Senior spécialisé en React, TypeScript, Node.js et technologies web modernes. Portfolio d'Etienne Chesnay.",
   "about": {
     "title": "À Propos",
-    "description": "Votre contenu à propos ira ici. Décrivez votre expérience, vos compétences et ce qui vous rend unique en tant qu'ingénieur front-end senior."
+    "description": "Votre contenu à propos ira ici. Décrivez votre expérience, vos compétences et ce qui vous rend unique en tant qu'ingénieur full stack senior."
   },
   "skills": {
     "title": "Compétences"
   },
   "portfolio": {
     "title": "Portfolio",
+    "irm": {
+      "title": "International Rugby Manager",
+      "description": "Un jeu de gestion de rugby : dirigez un club du Top 14 et vivez chaque match en direct. Je l'ai développé seul, du moteur de simulation à l'API et aux serveurs."
+    },
     "canalplus": {
       "title": "CanalPlus",
       "description": "Au sein du département Interfaces et Expériences de Canal+, je travaille sur le développement front-end des produits OTT."

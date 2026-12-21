@@ -1,6 +1,6 @@
 # Portfolio - Etienne Chesnay
 
-A modern, performant portfolio website showcasing my work as a Senior Front-End Engineer. Built with React Router v7, TypeScript, and Tailwind CSS, featuring smooth animations and internationalization support.
+A modern, performant portfolio website showcasing my work as a Senior Full Stack Engineer. Built with React Router v7, TypeScript, and Tailwind CSS, featuring smooth animations and internationalization support.
 
 🌐 **Live site**: [etiennechesnay.com](https://etiennechesnay.com)
 
